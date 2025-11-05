@@ -1,0 +1,33 @@
+{
+  "name": "relative-import-auto-fix",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CLI to automatically fix broken relative import paths, after refactors (strict, shortest path).",
+  "bin": {
+    "relative-import-auto-fix": "./tools/fix-imports.mjs"
+  },
+  "scripts": {
+    "fix": "node ./tools/fix-imports.mjs",
+    "fix:write": "node ./tools/fix-imports.mjs --write",
+    "fix:components": "node ./tools/fix-imports.mjs --dir src/components --write",
+    "fix:dry": "node ./tools/fix-imports.mjs --dir src/components"
+  },
+  "keywords": [
+    "imports",
+    "refactor",
+    "fix",
+    "vite",
+    "react",
+    "relative imports",
+    "cli",
+    "auto-fix",
+    "path-fix"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@babel/parser": "^7.25.0",
+    "@babel/traverse": "^7.25.0",
+    "fast-glob": "^3.3.2",
+    "prettier": "^3.3.3"
+  }
+}
